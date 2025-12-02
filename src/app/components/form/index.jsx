@@ -54,7 +54,7 @@ function Form() {
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8 mb-8">
             <div className="relative shrink-0">
               <img
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80"
+                src="profile.png"
                 alt="Profile"
                 className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-2xl ring-2 ring-[var(--accent-main)] ring-offset-4 ring-offset-[var(--card-bg)]"
               />
