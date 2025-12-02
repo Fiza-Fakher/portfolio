@@ -1,36 +1,56 @@
 @import "tailwindcss";
 
 :root {
-  /* Backgrounds */
-  --bg-primary: #212121;      /* main card bg */
-  --bg-secondary: #262626;    /* secondary sections */
-  --bg-overlay: #1a1a1a;      /* media badges */
-  --bg-accent: #e5ff00;       /* neon accents */
+  /* Page */
+  --page-bg: #e9f1fb;
 
-  /* Text */
-  --text-primary: #ffffff;    /* main text */
-  --text-secondary: #d0d0d0;  /* secondary text */
-  --text-tertiary: #a0a0a0;   /* minor/gray text */
-  --text-accent: #e5ff00;     /* neon text */
+  /* Card */
+  --card-bg: #ffffff;
+  --card-border: #d6e2f3;
+  --card-shadow: rgba(15, 23, 42, 0.18);
 
-  /* Borders */
-  --border-default: #2c2c2c;
-  --border-accent: #e5ff00;
+  /* Dividers */
+  --divider-border: #e1e7f2;
+
+  /* Typography */
+  --text-heading: #0f172a;       /* slate-900 */
+  --text-body: #4b5563;          /* slate-600 */
+  --text-body-strong: #1f2933;   /* slightly darker */
+  --text-subtle: #6b7280;        /* slate-500 */
+  --text-muted: #9ca3af;         /* slate-400 */
+  --text-muted-strong: #4b5563;  /* slate-600 */
+
+  /* Accent (blue) */
+  --accent-main: #2563eb;                     /* main blue */
+  --accent-main-shadow: rgba(37, 99, 235, 0.8);
+  --accent-soft-bg: #dbeafe;                  /* light blue background */
+  --accent-border: #bfdbfe;                   /* border for accent areas */
+  --accent-border-hover: #93c5fd;             /* if you need hover */
+
+  /* Secondary accent (sparkles) */
+  --accent-secondary: #fbbf24;  /* amber-400 / yellow for icon */
+
+  /* Section blocks */
+  --section-bg: #f4f7fd;
+  --section-border: #dde6f5;
+
+  /* Chips (media outlets) */
+  --chip-bg: #f5f7fb;
+  --chip-text: #4b5563;
+  --chip-border: #d9e2f2;
+  --chip-border-hover: #93c5fd;
+
+  /* Icons / buttons */
+  --icon-bg: #ffffff;
+  --icon-border: #cbd5f5;
+  --icon-invert: #ffffff;
+
+  /* Buttons / small UI */
+  --button-hover-bg: #f1f5f9;
 }
 
 /* Selection highlight */
 ::selection {
-  background-color: var(--bg-accent);
-  color: #000;
-}
-
-/* Optional: hover helper classes */
-.hover-bg-accent:hover {
-  background-color: var(--bg-accent) !important;
-}
-.hover-text-accent:hover {
-  color: var(--text-accent) !important;
-}
-.hover-border-accent:hover {
-  border-color: var(--border-accent) !important;
+  background-color: var(--accent-main);
+  color: #fff;
 }
