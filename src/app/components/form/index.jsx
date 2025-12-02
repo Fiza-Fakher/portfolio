@@ -18,13 +18,13 @@ function Form() {
       
       <div className="bg-[var(--card-bg)] w-full max-w-3xl rounded-2xl shadow-[0_20px_60px_var(--card-shadow)] overflow-hidden border border-[var(--card-border)] relative">
         
-        {/* top accent bar */}
+        
         <div
           className="absolute top-0 left-0 w-full h-1 shadow-[0_0_12px_var(--accent-main-shadow)]"
           style={{ backgroundColor: "var(--accent-main)" }}
         />
 
-        {/* Header */}
+        
         <div className="flex justify-between items-center px-8 py-6 border-b border-[var(--divider-border)]">
           <div className="flex items-center gap-3 text-[var(--text-heading)]">
             <div
@@ -48,9 +48,9 @@ function Form() {
           </a>
         </div>
 
-        {/* Body */}
+        
         <div className="p-8 md:p-10 text-[var(--text-body)]">
-          {/* Top section */}
+          
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8 mb-8">
             <div className="relative shrink-0">
               <img
@@ -58,7 +58,7 @@ function Form() {
                 alt="Profile"
                 className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-2xl ring-2 ring-[var(--accent-main)] ring-offset-4 ring-offset-[var(--card-bg)]"
               />
-              {/* status dot */}
+              
               <span className="absolute bottom-3 right-3 w-4 h-4 rounded-full ring-2 ring-[var(--card-bg)]" style={{ backgroundColor: "var(--accent-main)" }} />
             </div>
 
@@ -66,7 +66,7 @@ function Form() {
               <h2 className="text-2xl font-bold text-[var(--text-heading)] mb-2 text-center md:text-left flex items-center justify-center md:justify-start gap-3">
                 <LuSparkles className="text-[var(--accent-secondary)]" size={24} />
                 <span>
-                  Hi, I'm{" "}
+                  Hi, I'm
                   <span className="text-[var(--text-heading)]">Kashif Bin Umer</span>
                 </span>
               </h2>
@@ -75,7 +75,7 @@ function Form() {
                 into reality.
               </p>
 
-              {/* info box */}
+              
               <div
                 className="p-5 rounded-xl border transition-all group"
                 style={{
@@ -116,9 +116,9 @@ function Form() {
 
           <hr className="border-[var(--divider-border)] my-8" />
 
-          {/* History & Achievements */}
+          
           <div className="space-y-8">
-            {/* Internet History Section */}
+          
             <div>
               <h3 className="text-lg font-semibold text-[var(--text-heading)] mb-4 flex items-center gap-3">
                 <div
@@ -137,7 +137,7 @@ function Form() {
                   </span>{" "}
                   is a piece of history (est. 2021). Featured in:
                 </p>
-                {/* Media Badges */}
+          
                 <div className="flex flex-wrap gap-2">
                   {mediaOutlets.map((outlet, index) => (
                     <span
@@ -151,7 +151,7 @@ function Form() {
               </div>
             </div>
 
-            {/* Education Section */}
+          
             <div className="flex items-start gap-4 p-4 rounded-xl border border-[var(--section-border)] bg-[var(--section-bg)]">
               <div
                 className="bg-[var(--card-bg)] p-2 rounded-lg shrink-0 border"
@@ -173,7 +173,7 @@ function Form() {
               </div>
             </div>
 
-            {/* Angel Investor Note */}
+          
             <div className="flex items-center gap-3 justify-center md:justify-start bg-transparent p-3 rounded-lg">
               <LuCheck size={20} style={{ color: "var(--accent-main)" }} />
               <p className="text-sm text-[var(--text-body-strong)]">
@@ -184,12 +184,12 @@ function Form() {
                   style={{ color: "var(--accent-main)" }}
                 >
                   Linkedin
-                </a>{" "}
+                </a>
                 for portfolio details.
               </p>
             </div>
 
-            {/* Footer / Socials */}
+            
             <div className="pt-4 flex justify-center gap-6">
               <a
                 href="https://www.linkedin.com/in/kashif-bin-umer/"

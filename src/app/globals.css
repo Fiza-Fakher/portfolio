@@ -13,22 +13,22 @@
   --divider-border: #e1e7f2;
 
   /* Typography */
-  --text-heading: #0f172a;       /* slate-900 */
-  --text-body: #4b5563;          /* slate-600 */
-  --text-body-strong: #1f2933;   /* slightly darker */
-  --text-subtle: #6b7280;        /* slate-500 */
-  --text-muted: #9ca3af;         /* slate-400 */
-  --text-muted-strong: #4b5563;  /* slate-600 */
+  --text-heading: #0f172a;      
+  --text-body: #4b5563;         
+  --text-body-strong: #1f2933;  
+  --text-subtle: #6b7280;       
+  --text-muted: #9ca3af;        
+  --text-muted-strong: #4b5563; 
 
   /* Accent (blue) */
-  --accent-main: #2563eb;                     /* main blue */
+  --accent-main: #2563eb;                    
   --accent-main-shadow: rgba(37, 99, 235, 0.8);
-  --accent-soft-bg: #dbeafe;                  /* light blue background */
-  --accent-border: #bfdbfe;                   /* border for accent areas */
-  --accent-border-hover: #93c5fd;             /* if you need hover */
+  --accent-soft-bg: #dbeafe;                  
+  --accent-border: #bfdbfe;                 
+  --accent-border-hover: #93c5fd;             
 
   /* Secondary accent (sparkles) */
-  --accent-secondary: #fbbf24;  /* amber-400 / yellow for icon */
+  --accent-secondary: #fbbf24;  
 
   /* Section blocks */
   --section-bg: #f4f7fd;
